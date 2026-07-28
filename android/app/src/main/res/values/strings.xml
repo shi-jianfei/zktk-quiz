@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">章节刷题</string>
+    <string name="title_activity_main">章节刷题</string>
+    <string name="package_name">com.zktk.quiz</string>
+    <string name="custom_url_scheme">com.zktk.quiz</string>
+</resources>
